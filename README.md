@@ -1,0 +1,2 @@
+# SIGED-certificado-secundaria-autenticacion-LAMA870604HBCRRN09
+LAMA870604HBCRRN09
